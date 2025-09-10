@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oncora | Book Appointment</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">Oncora</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="patient_dashboard.html">Dashboard</a></li>
+        <li><a href="appointments.html">Appointments</a></li>
+        <li><a href="messages.html">Messages</a></li>
+        <li><a href="logout.html" class="btn-logout">Logout</a></li>
+      </ul>
+    </nav>
+    <div class="hamburger">&#9776;</div>
+  </header>
+
+  <section class="form-container">
+    <div class="form-card">
+      <h2>Book Appointment</h2>
+      <form>
+        <div class="form-group">
+          <label for="doctor">Select Doctor</label>
+          <select id="doctor" required>
+            <option>Dr. Ahmed - Oncology</option>
+            <option>Dr. Sara - Radiation</option>
+            <option>Dr. Rahim - Chemotherapy</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="date">Select Date</label>
+          <input type="date" id="date" required>
+        </div>
+        <div class="form-group">
+          <label for="time">Select Time</label>
+          <input type="time" id="time" required>
+        </div>
+        <button type="submit" class="btn-primary">Confirm Booking</button>
+      </form>
+    </div>
+  </section>
+
+  <script>
+    const hamburger = document.querySelector('.hamburger');
+    const navLinks = document.querySelector('.nav-links');
+    hamburger.addEventListener('click', () => navLinks.classList.toggle('show'));
+  </script>
+</body>
+</html>

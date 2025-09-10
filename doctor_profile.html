@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oncora | Doctor Profile</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">Oncora</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="doctor_dashboard.html">Dashboard</a></li>
+        <li><a href="doctor_appointments.html">Appointments</a></li>
+        <li><a href="doctor_messages.html">Messages</a></li>
+        <li><a href="doctor_profile.html" class="active">Profile</a></li>
+        <li><a href="logout.html" class="btn-logout">Logout</a></li>
+      </ul>
+    </nav>
+    <div class="hamburger">&#9776;</div>
+  </header>
+
+  <section class="dashboard">
+    <h2>My Profile</h2>
+    <div class="card">
+      <p><strong>Name:</strong> Dr. Ahmed</p>
+      <p><strong>Specialization:</strong> Oncology</p>
+      <p><strong>Email:</strong> dr.ahmed@oncora.com</p>
+      <p><strong>Experience:</strong> 10+ years</p>
+    </div>
+    <div class="form-card" style="margin-top:20px;">
+      <h3>Update Profile</h3>
+      <form>
+        <div class="form-group">
+          <label for="bio">Bio</label>
+          <textarea id="bio" rows="4" placeholder="Write a short bio..."></textarea>
+        </div>
+        <button type="submit" class="btn-primary">Save Changes</button>
+      </form>
+    </div>
+  </section>
+
+  <script>
+    document.querySelector('.hamburger').onclick = () => {
+      document.querySelector('.nav-links').classList.toggle('show');
+    };
+  </script>
+</body>
+</html>

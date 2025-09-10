@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oncora | Health Tips</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">Oncora</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="patient_dashboard.html">Dashboard</a></li>
+        <li><a href="appointments.html">Appointments</a></li>
+        <li><a href="messages.html">Messages</a></li>
+        <li><a href="logout.html" class="btn-logout">Logout</a></li>
+      </ul>
+    </nav>
+    <div class="hamburger">&#9776;</div>
+  </header>
+
+  <section class="dashboard">
+    <h2>Health Tips</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Nutrition</h3>
+        <p>Eat a balanced diet rich in fruits, vegetables, and whole grains.</p>
+      </div>
+      <div class="card">
+        <h3>Exercise</h3>
+        <p>Engage in at least 30 minutes of light physical activity daily.</p>
+      </div>
+      <div class="card">
+        <h3>Mental Health</h3>
+        <p>Practice relaxation, meditation, and seek support when needed.</p>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const hamburger = document.querySelector('.hamburger');
+    const navLinks = document.querySelector('.nav-links');
+    hamburger.addEventListener('click', () => navLinks.classList.toggle('show'));
+  </script>
+</body>
+</html>

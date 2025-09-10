@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oncora | Approve Appointments</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">Oncora</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="doctor_dashboard.html">Dashboard</a></li>
+        <li><a href="approve_appointments.html" class="active">Appointments</a></li>
+        <li><a href="doctor_messages.html">Messages</a></li>
+        <li><a href="logout.html" class="btn-logout">Logout</a></li>
+      </ul>
+    </nav>
+    <div class="hamburger">&#9776;</div>
+  </header>
+
+  <section class="dashboard">
+    <h2>Pending Appointment Requests</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Rahim</h3>
+        <p>Date: 23 Aug, 11:00 AM</p>
+        <button class="btn-primary">Approve</button>
+        <button class="btn-secondary">Reject</button>
+      </div>
+      <div class="card">
+        <h3>Aisha</h3>
+        <p>Date: 24 Aug, 4:00 PM</p>
+        <button class="btn-primary">Approve</button>
+        <button class="btn-secondary">Reject</button>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    document.querySelector('.hamburger').onclick = () => {
+      document.querySelector('.nav-links').classList.toggle('show');
+    };
+  </script>
+</body>
+</html>

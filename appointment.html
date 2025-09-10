@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oncora | My Appointments</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">Oncora</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="patient_dashboard.html">Dashboard</a></li>
+        <li><a href="appointments.html" class="active">Appointments</a></li>
+        <li><a href="messages.html">Messages</a></li>
+        <li><a href="logout.html" class="btn-logout">Logout</a></li>
+      </ul>
+    </nav>
+    <div class="hamburger">&#9776;</div>
+  </header>
+
+  <section class="dashboard">
+    <h2>My Appointments</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Upcoming</h3>
+        <ul>
+          <li>Dr. Ahmed - 22 Aug, 10:00 AM</li>
+          <li>Dr. Sara - 25 Aug, 3:00 PM</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Past</h3>
+        <ul>
+          <li>Dr. Rahim - 15 Aug, 12:00 PM</li>
+          <li>Dr. Aisha - 12 Aug, 9:00 AM</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const hamburger = document.querySelector('.hamburger');
+    const navLinks = document.querySelector('.nav-links');
+    hamburger.addEventListener('click', () => navLinks.classList.toggle('show'));
+  </script>
+</body>
+</html>
